@@ -134,6 +134,9 @@ link, so a desktop app can show them without adding a screen to the keyboard.
 - Grab the app from the [KeyBeacon releases](https://github.com/ykiewang/keybeacon/releases)
   (macOS / Windows). Hosts paired before the upgrade must re-pair once, because the GATT database
   now carries the KeyBeacon service.
+- The macOS app's **keymap viewer** labels this config's bindings by name — the media keys
+  (⏯ / VOL±), the `Ctrl+PageUp/Down` shortcuts and the mouse buttons (MKP1–MKP5) — using the HID
+  usage page that `zmk-keybeacon` v1.4.4 reports, instead of raw hex.
 
 ### How to Modify, Build and Flash
 
@@ -272,6 +275,8 @@ link, so a desktop app can show them without adding a screen to the keyboard.
 - Adept 是一体式键盘，天然就是 host-link 角色，无需分体角色配置。
 - app 见 [KeyBeacon releases](https://github.com/ykiewang/keybeacon/releases)（macOS / Windows）。
   刷入新固件后，之前配对过的主机需要重新配对一次，因为 GATT 数据库新增了 KeyBeacon 服务。
+- macOS app 的 **keymap viewer** 会按名称显示本配置的绑定——媒体键（⏯ / VOL±）、`Ctrl+PageUp/Down`
+  快捷键、鼠标键（MKP1–MKP5）——依据 `zmk-keybeacon` v1.4.4 上报的 HID usage page，而不是裸十六进制。
 
 ### 如何修改代码、构建并刷入固件
 

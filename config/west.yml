@@ -32,9 +32,12 @@ manifest:
     # and fixes struct zmk_behavior_binding include for non-Totem ZMK revisions.
     # v1.4.3 enumerates layers by id and skips reserved layers, so the layers
     # after a `status = "reserved"` node are no longer reported as all-unknown.
+    # v1.4.4 makes &kp bindings report their HID usage page and implicit
+    # modifiers in param2, so the host can label C_VOL_UP / LC(PAGE_UP) instead
+    # of showing hex.
     - name: zmk-keybeacon
       remote: ykiewang
-      revision: v1.4.3
+      revision: v1.4.4
 
   self:
     path: config
