@@ -30,9 +30,11 @@ manifest:
     # compile keybeacon.c out. Pin the tag, never a branch.
     # v1.4.2 adds KBP 1.4 paged KeymapData (AA5/AA6/AA7) for keymap viewer
     # and fixes struct zmk_behavior_binding include for non-Totem ZMK revisions.
+    # v1.4.3 enumerates layers by id and skips reserved layers, so the layers
+    # after a `status = "reserved"` node are no longer reported as all-unknown.
     - name: zmk-keybeacon
       remote: ykiewang
-      revision: v1.4.2
+      revision: v1.4.3
 
   self:
     path: config
