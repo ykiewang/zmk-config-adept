@@ -28,9 +28,10 @@ manifest:
     # BLE link. v1.2.1 is the first release whose cmake guard links the module
     # on a unibody (non-split) build like this one; older tags build green but
     # compile keybeacon.c out. Pin the tag, never a branch.
+    # v1.4.1 adds KBP 1.4 paged KeymapData (AA5/AA6/AA7) for keymap viewer.
     - name: zmk-keybeacon
       remote: ykiewang
-      revision: v1.2.1
+      revision: v1.4.1
 
   self:
     path: config
